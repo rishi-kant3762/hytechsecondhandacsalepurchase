@@ -1,0 +1,331 @@
+/* Default Color File  */
+
+
+
+
+/* Color */
+a:hover,
+a {
+    color:#008acc;
+}
+
+.scroll-to-top:hover,
+.preloader-close,
+.search-popup .search-form fieldset input[type="submit"] {
+    background-color:#008acc;
+}
+
+.scroll-to-top {
+    color:#008acc;
+    border: 2px dashed#008acc;
+}
+
+.btn-style-one.style-two i {
+    color:#008acc;
+}
+
+.btn-style-one.style-two:before {
+    background:#db0000;
+}
+
+.btn-style-one.style-two:hover {
+    border-color:#008acc;
+}
+
+.btn-style-one {
+    background-color:#db0000;
+}
+
+.header-top .social-icon li a:hover {
+    color:#008acc;
+}
+
+.main-menu .navigation>li>ul>li>a:hover {
+    color:#008acc;
+}
+
+.main-menu .navigation>li>ul>li>ul>li>a:hover {
+    color:#008acc;
+}
+
+.banner-section .banner-slider-button-next:hover {
+    background-color:#008acc;
+}
+
+.banner-section .banner-slider-button-prev:hover {
+    background-color:#008acc;
+}
+
+.btn-style-one.style-two:hover {
+    border-color:#008acc;
+    background-color:#008acc;
+}
+
+.btn-style-one.style-three:before {
+    background-color:#008acc;
+}
+
+.btn-style-one.style-three:hover {
+    background-color:#008acc;
+}
+
+.header-top .location i {
+    color:#008acc;
+}
+
+.header-top ul.contact-info li i {
+    color:#008acc;
+}
+
+.main-menu .navigation>li.current>a {
+    color:#008acc;
+}
+
+.banner-section .banner-slider-button-next {
+    color:#008acc;
+    border: 2px dashed#008acc;
+}
+
+.banner-section .banner-slider-button-prev {
+    color:#008acc;
+    border: 2px dashed#008acc;
+}
+
+.banner-section .contact-number .number a {
+    color:#008acc;
+}
+
+.banner-section .video-box a {
+    color:#008acc;
+}
+
+.sec-title .sub-title {
+    color:#008acc;
+}
+
+.sec-title .sub-title {
+    color:#008acc;
+}
+
+.about-us-section .years-of-experience h4 {
+    color:#008acc;
+}
+  
+.service-block-one .icon {
+    color:#008acc;
+}
+
+.service-block-one .icon:before {
+    background-color:#008acc;
+}
+
+.service-block-one h4 a:hover {
+    color:#008acc;
+}
+
+.video-section .video-btn a {
+	background-color:#008acc;
+}
+
+.whychoose-us-section .icon-box .icon {
+    color:#008acc;
+}
+
+.whychoose-us-section .icon-box .icon:before {
+    background-color:#008acc;
+}
+
+.whychoose-us-section .icon-box h4 a:hover {
+    color:#008acc;
+}
+
+.whychoose-us-section .phone {
+    background:#008acc;
+}
+
+.testimonial-block .author-info .designation {
+    color:#008acc;
+}
+
+.testimonials-section .owl-theme .owl-nav .owl-prev:hover:after,
+.testimonials-section .owl-theme .owl-nav .owl-next:hover:after {
+    color:#008acc;
+}
+
+.funfacts-section:before {
+    background-color:#008acc;
+}
+
+.funfact-block-one .count-box {
+    color:#008acc;
+}
+
+.news-block-one h4 a:hover {
+    color:#008acc;
+}
+
+.newsletter-section h2 span {
+    color:#008acc;
+}
+
+.about-widget .copyright a {
+    color:#008acc;
+}
+
+.links-widget .list li a:hover {
+    color:#008acc;
+}
+
+.contact-widget ul li a {
+    color:#008acc;
+}
+
+.footer-bottom .social-icon li a:hover {
+    background:#008acc;
+}
+
+.footer-menu li a:hover {
+    color:#008acc;
+}
+
+.main-header .header-upper .location i {
+    color:#008acc;
+}
+
+.process-block .count {
+    background-color:#008acc;
+}
+
+.whychoose-us-section-two .icon-box .icon {
+    color:#008acc;
+}
+
+.whychoose-us-section-two .icon-box .icon:before {
+    background-color:#008acc;
+}
+
+.whychoose-us-section-two .icon-box h4 a:hover {
+    color:#008acc;
+}
+
+.pricing-block .inner-box:before {
+    background-color:#008acc;
+}
+
+.pricing-block .price {
+    color:#008acc;
+}
+
+.pricing-block ul li:before {
+    background-color:#008acc;
+}
+
+.team-blcok .social-icon li a:hover {
+    background:#008acc;
+    border-color:#008acc;
+}
+
+.cta-section .offer {
+    color:#008acc;
+}
+
+.cta-section .offer h4 {
+    color:#008acc;
+}
+
+.contact-info-section .icon {
+    color:#008acc;
+}
+
+.contact-info-section .icon:before {
+    background-color:#008acc;
+}
+
+.contact-info-section h4 {
+    color:#008acc;
+}
+
+.about-us-section-two .offer {
+    color:#008acc;
+}
+
+.about-us-section-two .offer h4 {
+    color:#008acc;
+}
+
+.whychoose-us-section-three .icon-box .icon {
+    color:#008acc;
+}
+
+.whychoose-us-section-three .icon-box .icon:before {
+    background-color:#008acc;
+}
+
+.whychoose-us-section-three .icon-box h4 a:hover {
+    color:#008acc;
+}
+
+.whychoose-us-section-three .video-btn a {
+	background-color:#008acc;
+}
+
+.testimonial-block-two .author-info .designation {
+    color:#008acc;
+}
+
+.gallery-section .filter-tabs li.active {
+    background:#008acc;
+    border-color:#008acc;
+}
+
+.gallery-block .zoom-btn {
+    background:#008acc;
+}
+
+.contact-form-section .sec-title h2 span {
+    color:#008acc;
+}
+
+.sidebar .categories ul li.active {
+    background-color:#008acc;
+}
+
+.sidebar .categories ul li.active a {
+    border-color:#008acc;
+}
+
+.offer-widget .image:before {
+    background-color:#008acc;
+}
+
+.service-details .process-block-two .count {
+    background:#008acc;
+}
+
+.page-pagination li.active a,
+.page-pagination li a:hover {
+	border-color:#008acc;
+	background-color:#008acc;
+}
+
+.page-pagination li:last-child a:hover,
+.page-pagination li:first-child a:hover {
+	color:#008acc;
+}
+
+.comments-area .comment-box .reply-btn:hover{
+	color:#008acc;
+}
+
+.blog-single-post blockquote .text {
+    color:#008acc;
+}
+
+
+
+
+
+
+
+
+
